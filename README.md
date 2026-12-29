@@ -44,8 +44,8 @@ Explore my development work and projects through this portfolio.
 ## Contact
 
 - GitHub: https://github.com/Rafid-coder
-- LinkedIn: [Add your LinkedIn URL]
-- Portfolio: [Add your live website URL]
+- LinkedIn: https://www.linkedin.com/in/rafid-mehfooz-coder512850390/
+
 
 ---
 
