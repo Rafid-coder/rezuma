@@ -9,7 +9,7 @@ I'm a Web Developer passionate about creating modern, responsive, and user-frien
 
 
 <p align="center">
-  <img src="assets/images/portfolio-preview.png"
+  <img src="images/portfolio-preview.png"
        alt="Rafid Portfolio Website Preview"
        width="100%">
 </p>
